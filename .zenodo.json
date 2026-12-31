@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Discrete L-infinity-L1-H1 Gagliardo-Nirenberg Inequality and Homogeneous Additive Support-Switching Cascade",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-gagliardo-nirenberg-support-cascade",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>On the finite lattice {0, 1, ..., N} (N &gt;= 1) with left Dirichlet condition u_0 = 0, we establish exact sharp constants and unique extremizers for the scale-invariant additive inequality ‖u‖_inf^2 &lt;= C_N^{add}(lambda)(E(u) + lambda ‖u‖_inf ‖u‖_1) and the multiplicative discrete Gagliardo-Nirenberg inequality ‖u‖_inf^2 &lt;= C_N(beta) ‖u‖_1^beta E(u)^(1 - beta/2) (beta in (0, 2)). In the additive problem, the unique extremizer is a compactly supported discrete free-boundary parabola whose active support length s cascades continuously across the rational thresholds lambda_s = 4/(s(s+1)). In the multiplicative problem, beta = 2/3 separates full-support growth (toward the half-line Nagy constant (9/4)^(2/3)) from lattice freezing for beta &gt; 2/3. At beta = 1, we prove 625 ‖u‖_inf^4 &lt;= 640 ‖u‖_1^2 E(u) for all N &gt;= 2 and determine the exact Kronecker-delta collapse threshold beta_1 ~ 1.028016306521174. The additive cascade, universal beta = 1 theorem, and B_s &lt; 1 barrier are formalized without sorry in Lean 4.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Gagliardo-Nirenberg inequality",
+    "sharp constants",
+    "free-boundary problem",
+    "support-switching cascade",
+    "lattice freezing",
+    "discrete Sobolev interpolation"
+  ],
+  "language": "eng"
+}

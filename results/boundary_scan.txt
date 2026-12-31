@@ -1,0 +1,21 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+Paper: Sharp Discrete L-infinity-L1-H1 Gagliardo-Nirenberg Inequality and Homogeneous Additive Support-Switching Cascade
+Date: 2026-12-30
+
+## Theorem 1 (Homogeneous Additive Support-Switching Cascade)
+1. Zero sequence (u = 0): ||u||_inf = 0, E(u) = 0, ||u||_1 = 0; 0 <= 0 holds trivially.
+2. Chain length N = 1: threshold set {1 <= s <= N-1} is empty; lam_1 = 0, lam_0 = +inf, so s = 1 is active for all lam >= 0. Extremizer v = (0, 1) gives 1/C_1^{add}(lam) = 1 + lam, and E(u) + lam |u_1|^2 = (1 + lam) |u_1|^2 holds with equality for every u_1 in R.
+3. Unpenalized limit (lam = 0): active support is s = N, 1/C_N^{add}(0) = 1/N, v_k = k/N, giving ||u||_inf^2 <= N E(u) by Cauchy-Schwarz. Any early-peak sequence m < N satisfies E(u) >= E(tilde u) >= 1/m > 1/N directly (without needing modulus-1 tails; e.g. u = (0, 1, -1) loses energy at the sign flip and u = (0, 1/2, -1, -1) has strict prefix loss even on its constant tail). Global sign recovery u = +/- v holds at equality because the canonical minimizing profile v_k is strictly positive on its active support {N - s + 1, ..., N}.
+4. Switching thresholds (lam = lam_s = 4/(s(s+1)), 1 <= s <= N-1): v_{N-s} = 0 on the (s+1)-site formula (while v_{N-s+1} = 2/(s(s+1)) > 0) and mu_{N-s} = 0 on the s-site formula; both formulas yield identical extremizer vectors and identical constants C_N^{add}(lam_s).
+5. Non-monotone and signed sequences: if u changes sign across adjacent nonzero entries, E(|u|) < E(u) strictly; if the first peak m < N, truncation and left-padding preserves ||u||_inf while strictly decreasing either E(u) or ||u||_1 (for lam > 0, or E(u) > 1/N via prefix energy for lam = 0). No sign change through zeros can occur in an extremizer because v_k > 0 on all active sites k > N - s when lam in [lam_s, lam_{s-1}) (or lam >= 2 for s = 1).
+
+## Theorem 2 (Multiplicative Discrete Gagliardo-Nirenberg & Universal beta = 1 Law)
+1. Zero sequence (u = 0): ||u||_inf = 0, ||u||_1 = 0, E(u) = 0; 0 <= 0 holds trivially.
+2. Chain length N = 1: C_1(beta) = 1 for every beta in (0, 2), with every nonzero vector (0, u_1) extremal up to scale; coexistence jumps do not occur at N = 1.
+3. Exponent boundary beta -> 0+: on K_N, Phi_beta(u) = L(u)^beta E(u)^{1 - beta/2} converges uniformly to E(u), so C_N(beta) -> C_N^{add}(0) = N.
+4. Critical scaling exponent beta = 2/3 (N >= 2): B_s(t) > 2/3 on every branch 2 <= s <= N - 1 and on [1, (N+1)/(N-1)] for s = N, forcing unique full-support extremizer s = N with v_1 > 0; C_N(2/3) increases strictly with N toward (9/4)^{2/3} = (3/2)^{4/3}.
+5. Subcritical exponents 0 < beta < 2/3 (N >= 2): unique full-support extremizer s = N forced; C_N(beta) diverges as Theta(N^{1 - 3*beta/2}).
+6. Supercritical freezing 2/3 < beta < 2 (N >= 2): max_t B_s(t) = 2(sqrt(1 + a_s) - sqrt(a_s))^2 decreases strictly to 2/3, capping s(beta) <= s_0(beta) independently of N for all N >= s_0(beta). Support transitions for beta in (2/3, beta_1] can exhibit first-order coexistence of two distinct extremizers (e.g. s = 3 and s = 2 at beta_{3,2} ~ 0.8989275 for N >= 3).
+7. Universal beta = 1 law: for N = 1, C_1(1) = 1 for all u. For every N >= 2, B_s(t) < 1 for all s >= 3 forces s in {1, 2}, and C_N(1) = 8*sqrt(10)/25 (625 ||u||_inf^4 <= 640 ||u||_1^2 E(u)) is attained for nonzero u uniquely up to scaling by (0, ..., 0, 1/4, 1).
+8. Kronecker-delta collapse beta >= beta_1 (N >= 2): on s = 2, B_2(6c) <= 8/9 < 1 on [0, 1/6], and L_2(c)^2 > E_2(c) for all c in [1/6, 1/2), so g(beta) strictly increases across 1 at unique beta_1 in [1.028016306521173, 1.028016306521175]. For beta > beta_1, Kronecker delta s = 1 is the unique extremizer with C_N(beta) = 1; at beta = beta_1, exact two-point coexistence holds between s = 1 and s = 2 (c_1 ~ 0.298510903).

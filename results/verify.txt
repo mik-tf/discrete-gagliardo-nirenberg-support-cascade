@@ -1,0 +1,26 @@
+[1/5] Exact rational verification of Theorem 1 (N = 1..20)...
+      PASS: 670 exact (N, lambda) KKT and switch instances verified.
+[2/5] Adversarial signed trial sweep (22,500 draws, N = 1..30)...
+      PASS: 21368 random/adversarial signed vectors passed with 0 violations.
+[3/5] 50-digit mpmath verification of Theorem 2, Nagy limit, and beta_1...
+      b2_max  = 1.038987706591831408
+      b3_max  = 0.90283245929027293967
+      C(1)    = 1.0119288512538813862 (8*sqrt(10)/25)
+      beta_1  = 1.0280163065211742889
+      c_1     = 0.29851090295296203288
+      Nagy2/3 = 1.7170713638299978017 vs C_160(2/3) = 1.7067760932969134058
+      PASS: 50-digit Theorem 2 invariants and beta_1 confirmed.
+[4/5] Computing phase diagram & 39-point beta grid in (0, 2)...
+      beta=0.5000: s*(N=30)=30, c*=0.0004298765656, C_30=3.35541120558
+      beta=0.6667: s*(N=30)=30, c*=0.0008574709724, C_30=1.66569129331
+      beta=0.7500: s*(N=30)= 8, c*=0.015625, C_30=1.28771350957
+      beta=0.8000: s*(N=30)= 5, c*=0.04, C_30=1.18331262801
+      beta=0.8500: s*(N=30)= 3, c*=0.08938338187, C_30=1.11523706676
+      beta=0.9000: s*(N=30)= 2, c*=0.1723828411, C_30=1.06653115042
+      beta=1.0000: s*(N=30)= 2, c*=0.25, C_30=1.01192885125
+      beta=1.0200: s*(N=30)= 2, c*=0.2805733067, C_30=1.00316135679
+      beta=1.0500: s*(N=30)= 1, c*=0.5, C_30=1.0
+      beta_{3,2} = 0.8989275049805441 (coexistence s=3 / s=2)
+[5/5] Cross-checking explicit scout values...
+      PASS: All scout benchmarks match to machine/exact precision.
+ALL PASS

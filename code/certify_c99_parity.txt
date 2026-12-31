@@ -1,0 +1,19 @@
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+bb9dbd9fd16c8b4769442f71ae3c7dc266ffb8442c35729c3694ee1ed6c635af  o0.txt
+bb9dbd9fd16c8b4769442f71ae3c7dc266ffb8442c35729c3694ee1ed6c635af  o2.txt
+bb9dbd9fd16c8b4769442f71ae3c7dc266ffb8442c35729c3694ee1ed6c635af  ub.txt
+-O0 == -O2 (byte-identical SHA-256)
+[SELFTEST] PASS: clean control passed and 4/4 sabotage mutants were strictly rejected.
+FMA=0
+[T1] PASS: 670 exact (N, lambda) KKT and switch states verified (N=1..20).
+[T2-beta=1] PASS: B_s < 1 barrier (s>=3), exact 625 H^4 <= 640 L^2 E witness, and AM-GM identity verified.
+[T2-beta1] PASS: Q60 outward interval certifies beta_1 in [1.028016306521173, 1.028016306521175] (signs: lo=-1, hi=1).
+[SELFTEST] PASS: clean control passed and 4/4 sabotage mutants were strictly rejected.
+ALL C99 CHECKS PASS
+=== Secondary Compiler Parity (GCC 13.3 toolchain) ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+bb9dbd9fd16c8b4769442f71ae3c7dc266ffb8442c35729c3694ee1ed6c635af  o0.txt
+bb9dbd9fd16c8b4769442f71ae3c7dc266ffb8442c35729c3694ee1ed6c635af  o2.txt
+-O0 == -O2 (byte-identical SHA-256)
+[SELFTEST] PASS: clean control passed and 4/4 sabotage mutants were strictly rejected.
+FMA=0

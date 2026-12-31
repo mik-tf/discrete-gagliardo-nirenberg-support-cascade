@@ -1,0 +1,69 @@
+=== lake build ===
+⚠ [18250/18258] Replayed DiscreteGN.Defs
+warning: DiscreteGN/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran DiscreteGN.Defs:irArts
+warning: DiscreteGN/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18258] Built DiscreteGN.Additive (10s)
+✔ [18254/18258] Built DiscreteGN.Multiplicative (19s)
+✔ [18256/18258] Built DiscreteGN (5.7s)
+Build completed successfully (18258 jobs).
+=== AxiomsCheck ===
+'DiscreteGN.additive_free_boundary_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGN.additive_extremizer_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGN.additive_switch_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGN.gn_beta_one_universal_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGN.gn_beta_one_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteGN.b_s_lt_one_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker ===
+leanchecker exit 0
+=== lean-challenge-check ===
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "7a88843622dfb8f80eb404fb6f14765e347ced31fb8dbaa34d851f80094a9052",
+  "lines": 76,
+  "theorems": [
+    "DiscreteGN.additive_free_boundary_cascade",
+    "DiscreteGN.additive_extremizer_attains",
+    "DiscreteGN.additive_switch_coincidence",
+    "DiscreteGN.gn_beta_one_universal_sharp",
+    "DiscreteGN.gn_beta_one_attained",
+    "DiscreteGN.b_s_lt_one_barrier"
+  ],
+  "modules": [
+    "DiscreteGN"
+  ],
+  "axioms": {
+    "DiscreteGN.additive_free_boundary_cascade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteGN.additive_extremizer_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteGN.additive_switch_coincidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteGN.gn_beta_one_universal_sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteGN.gn_beta_one_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteGN.b_s_lt_one_barrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
