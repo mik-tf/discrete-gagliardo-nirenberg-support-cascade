@@ -2,7 +2,7 @@
 title: "Sharp Discrete L-infinity-L1-H1 Gagliardo-Nirenberg Inequality and Homogeneous Additive Support-Switching Cascade"
 description: "We determine exact sharp constants and free-boundary parabola extremizers for the discrete L-infinity, l1, and H1 additive and multiplicative Gagliardo-Nirenberg inequalities on finite chains with a left Dirichlet zero, proving lattice freezing above beta = 2/3, a universal beta = 1 constant 8*sqrt(10)/25, and Kronecker-delta collapse at beta_1."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 26D10 (primary); 39A12, 46E35, 49K21 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837475](https://doi.org/10.5281/zenodo.25837475). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -447,7 +447,7 @@ gcc -std=c99 -O2 -Wall -Wextra -Werror -pedantic -ffp-contract=off \
 (cd lean && lake env leanchecker DiscreteGN.Multiplicative)
 ```
 
-On the primary GCC 15.2.0 toolchain, the C99 certifier was verified byte-identical across `-O0`, `-O2`, and UBSan/ASan (`-fsanitize=undefined,address`) with 0 FMA instructions (`objdump`), and passed secondary `-O0 == -O2` and `--selftest` parity on GCC 13.3.0. The code and data are archived at https://github.com/mik-tf/discrete-gagliardo-nirenberg-support-cascade; the archived DOI is added in version 1.0.1.
+On the primary GCC 15.2.0 toolchain, the C99 certifier was verified byte-identical across `-O0`, `-O2`, and UBSan/ASan (`-fsanitize=undefined,address`) with 0 FMA instructions (`objdump`), and passed secondary `-O0 == -O2` and `--selftest` parity on GCC 13.3.0. The code and data are archived at https://github.com/mik-tf/discrete-gagliardo-nirenberg-support-cascade (DOI: 10.5281/zenodo.25837475).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

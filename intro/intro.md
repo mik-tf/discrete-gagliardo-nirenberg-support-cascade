@@ -2,7 +2,7 @@
 title: "When does a chain freeze its tail? An introduction to discrete Gagliardo-Nirenberg cascades"
 description: "A plain-language introduction to the paper: on a finite chain tied down at one end, the sharpest balance between height, total mass, and slope energy switches its support step by step and freezes on just two sites at the universal constant 8*sqrt(10)/25."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "When does a chain freeze its tail?"
 
 **Keywords.** Discrete Gagliardo-Nirenberg inequality; free-boundary parabola; support switching; lattice freezing; sharp constants.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837475](https://doi.org/10.5281/zenodo.25837475). This text is licensed under CC BY 4.0.*
 
 # A chain tied at one end {#sec.chain}
 

@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25837475](https://doi.org/10.5281/zenodo.25837475))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837475.svg)](https://doi.org/10.5281/zenodo.25837475)
 
 On the finite lattice `{0, 1, ..., N}` (`N >= 1`) with left Dirichlet condition `u_0 = 0`, this research paper establishes exact sharp constants (and unique extremizers throughout the additive cascade and at generic multiplicative exponents outside coexistence jumps) for the scale-invariant additive inequality `||u||_inf^2 <= C_N^{add}(lambda) (E(u) + lambda ||u||_inf ||u||_1)` and the multiplicative discrete Gagliardo-Nirenberg inequality `||u||_inf^2 <= C_N(beta) ||u||_1^beta E(u)^(1 - beta/2)` (`beta in (0, 2)`).
 
@@ -42,7 +44,7 @@ The Lean 4 project builds with zero `sorry` and standard axioms only (`propext`,
 
 ## Cite as
 
-Michaël Perreault, *Sharp Discrete L-infinity-L1-H1 Gagliardo-Nirenberg Inequality and Homogeneous Additive Support-Switching Cascade*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Discrete L-infinity-L1-H1 Gagliardo-Nirenberg Inequality and Homogeneous Additive Support-Switching Cascade*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
